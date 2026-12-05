@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add("js")</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="H57v9DyPzkJ_yp3FWpEBNrvnEc-AJ4FRSz-Rl57JsHc">
@@ -13,10 +14,10 @@
   <meta property="og:url" content="https://sivasaikrishnasuryadevara.com/">
   <meta name="twitter:card" content="summary">
   <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232563eb'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231c1917'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-style='italic' fill='%23f6f1e9' text-anchor='middle'%3Es%3C/text%3E%3Ccircle cx='46' cy='20' r='5' fill='%23c2410c'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,450 +43,471 @@
   </script>
   <style>
     :root {
-      --bg: #f7f8fa;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #4b5563;
-      --faint: #6b7280;
-      --line: #e5e7eb;
-      --dot: rgba(15, 23, 42, 0.07);
-      --accent: #2563eb;
-      --accent-2: #0d9488;
-      --accent-soft: #eff4ff;
-      --glow: rgba(37, 99, 235, 0.10);
-      --ok: #047857; --ok-soft: #ecfdf5;
-      --cdk: #b45309; --cdk-soft: #fff7ed;
-      --tf: #6d28d9; --tf-soft: #f5f3ff;
-      --k8s: #0369a1; --k8s-soft: #f0f9ff;
-      --term-bg: #0b1220; --term-text: #cbd5e1;
-      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --paper: #f6f1e9;
+      --paper-2: #efe8dc;
+      --card: #fbf8f3;
+      --ink: #1c1917;
+      --ink-2: #44403c;
+      --ink-3: #78716c;
+      --rule: #ddd4c6;
+      --accent: #c2410c;
+      --accent-ink: #9a3412;
+      --sage: #4d7c6f;
+      --orbit: rgba(28, 25, 23, 0.16);
+      --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
       --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      --shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px -12px rgba(15,23,42,.12);
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --bg: #070b14; --surface: #0f1522; --text: #e5e9f0; --muted: #a3acbb; --faint: #8a93a3; --line: #1e2636;
-        --dot: rgba(255,255,255,0.05); --accent: #7aa2ff; --accent-2: #2dd4bf; --accent-soft: #141d33; --glow: rgba(122,162,255,0.12);
-        --ok: #34d399; --ok-soft: #0c2620; --cdk: #fbbf24; --cdk-soft: #2a1f0b; --tf: #c4b5fd; --tf-soft: #1d1733; --k8s: #7dd3fc; --k8s-soft: #0c2130;
-        --term-bg: #05080f; --shadow: 0 1px 2px rgba(0,0,0,.3), 0 10px 30px -12px rgba(0,0,0,.6);
+        --paper: #14120f; --paper-2: #1b1814; --card: #1d1a16; --ink: #f2ece2; --ink-2: #cfc6b8; --ink-3: #9c9285;
+        --rule: #332e27; --accent: #f97316; --accent-ink: #fdba74; --sage: #8fbcae; --orbit: rgba(242, 236, 226, 0.16);
       }
     }
     :root[data-theme="dark"] {
-      --bg: #070b14; --surface: #0f1522; --text: #e5e9f0; --muted: #a3acbb; --faint: #8a93a3; --line: #1e2636;
-      --dot: rgba(255,255,255,0.05); --accent: #7aa2ff; --accent-2: #2dd4bf; --accent-soft: #141d33; --glow: rgba(122,162,255,0.12);
-      --ok: #34d399; --ok-soft: #0c2620; --cdk: #fbbf24; --cdk-soft: #2a1f0b; --tf: #c4b5fd; --tf-soft: #1d1733; --k8s: #7dd3fc; --k8s-soft: #0c2130;
-      --term-bg: #05080f; --shadow: 0 1px 2px rgba(0,0,0,.3), 0 10px 30px -12px rgba(0,0,0,.6);
+      --paper: #14120f; --paper-2: #1b1814; --card: #1d1a16; --ink: #f2ece2; --ink-2: #cfc6b8; --ink-3: #9c9285;
+      --rule: #332e27; --accent: #f97316; --accent-ink: #fdba74; --sage: #8fbcae; --orbit: rgba(242, 236, 226, 0.16);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body {
-      margin: 0; color: var(--text); font: 400 16px/1.65 var(--sans); -webkit-font-smoothing: antialiased;
-      background-color: var(--bg);
-      background-image: radial-gradient(var(--dot) 1px, transparent 1px);
-      background-size: 22px 22px;
-    }
-    /* soft color glow + cursor spotlight */
-    .glow { position: fixed; inset: 0; pointer-events: none; z-index: 0;
-      background:
-        radial-gradient(600px circle at var(--mx, 20%) var(--my, 10%), var(--glow), transparent 60%),
-        radial-gradient(900px circle at 0% 0%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 55%),
-        radial-gradient(800px circle at 100% 100%, color-mix(in srgb, var(--accent-2) 7%, transparent), transparent 55%);
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-    code { font-family: var(--mono); font-size: 0.86em; }
-    .skip { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: 8px 12px; border-radius: 6px; z-index: 20; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
+    body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 50; background-image: var(--grain); opacity: .55; mix-blend-mode: multiply; }
+    :root[data-theme="dark"] body::before { mix-blend-mode: screen; opacity: .25; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) body::before { mix-blend-mode: screen; opacity: .25; } }
+    a { color: inherit; text-decoration-color: color-mix(in srgb, var(--accent) 60%, transparent); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+    a:hover { color: var(--accent); }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+    code { font-family: var(--mono); font-size: .82em; }
+    ::selection { background: var(--accent); color: var(--paper); }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    @media (min-width: 900px) { .wrap { padding: 0 48px; } }
+    .skip { position: absolute; left: -999px; top: 8px; background: var(--card); padding: 8px 12px; z-index: 60; }
     .skip:focus { left: 16px; }
 
-    .layout { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 0 20px; display: grid; grid-template-columns: minmax(0, 1fr); }
-    @media (min-width: 1024px) { .layout { grid-template-columns: 380px minmax(0, 1fr); gap: 72px; padding: 0 48px; } }
+    /* Top bar */
+    .bar { position: fixed; top: 0; left: 0; right: 0; z-index: 40; transition: background .3s, border-color .3s; border-bottom: 1px solid transparent; }
+    .bar.solid { background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px); border-color: var(--rule); }
+    .bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { font: italic 400 1.45rem/1 var(--serif); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+    .brand i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); display: inline-block; }
+    .links { display: none; gap: 26px; font-size: .86rem; color: var(--ink-2); }
+    .links a { text-decoration: none; }
+    @media (min-width: 860px) { .links { display: flex; } }
+    .tog { background: none; border: 1px solid var(--rule); color: var(--ink-2); border-radius: 999px; width: 34px; height: 34px; cursor: pointer; font-size: .95rem; display: grid; place-items: center; }
 
-    /* ---------- Sidebar ---------- */
-    .side { padding: 48px 0 16px; }
-    @media (min-width: 1024px) { .side { position: sticky; top: 0; height: 100vh; padding: 80px 0 44px; display: flex; flex-direction: column; } }
-    .mono-badge { width: 52px; height: 52px; border-radius: 15px; display: grid; place-items: center; color: #fff; font-weight: 800; letter-spacing: .02em;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 10px 30px -10px color-mix(in srgb, var(--accent) 70%, transparent); margin-bottom: 22px; }
-    .side h1 { font-size: clamp(2.1rem, 4.2vw, 2.7rem); line-height: 1.05; letter-spacing: -0.035em; margin: 0; font-weight: 800; }
-    .role { margin: 14px 0 0; font-size: 1.12rem; font-weight: 600;
-      background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .pitch { margin: 10px 0 0; color: var(--muted); max-width: 33ch; }
-    .status { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: 0.82rem; color: var(--muted); border: 1px solid var(--line); background: var(--surface); padding: 5px 12px 5px 10px; border-radius: 999px; }
-    .status i { width: 8px; height: 8px; border-radius: 50%; background: #10b981; box-shadow: 0 0 0 0 rgba(16,185,129,.6); animation: pulse 2.4s infinite; }
-    @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(16,185,129,.55); } 70% { box-shadow: 0 0 0 8px rgba(16,185,129,0); } 100% { box-shadow: 0 0 0 0 rgba(16,185,129,0); } }
-    .nav { display: none; margin-top: 44px; }
-    @media (min-width: 1024px) { .nav { display: block; } }
-    .nav a { display: flex; align-items: center; gap: 14px; padding: 6px 0; color: var(--faint); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; }
-    .nav a::before { content: ""; width: 26px; height: 2px; border-radius: 2px; background: currentColor; opacity: .5; transition: width .25s ease, opacity .25s ease, background .25s; }
-    .nav a:hover, .nav a.active { color: var(--text); text-decoration: none; }
-    .nav a:hover::before, .nav a.active::before { width: 58px; opacity: 1; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
-    .social { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-    @media (min-width: 1024px) { .social { margin-top: auto; } }
-    .social a { font-size: 0.82rem; font-weight: 500; color: var(--muted); border: 1px solid var(--line); background: var(--surface); padding: 5px 11px; border-radius: 999px; transition: color .2s, border-color .2s, transform .2s; }
-    .social a:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
-    .theme { margin-top: 14px; background: none; border: 0; color: var(--faint); padding: 4px 0; font: 500 0.8rem var(--sans); cursor: pointer; align-self: flex-start; }
-    .theme:hover { color: var(--text); }
+    /* Hero */
+    .hero { min-height: 100vh; min-height: 100svh; display: grid; align-items: center; padding: 96px 0 56px; position: relative; overflow: hidden; }
+    .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; align-items: center; width: 100%; }
+    @media (min-width: 960px) { .hero .wrap { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 24px; } }
+    .kicker { font: 500 .76rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+    .kicker::before { content: ""; width: 36px; height: 1px; background: var(--accent); }
+    .hero h1 { font: 400 clamp(3.6rem, 9vw, 7.6rem)/.92 var(--serif); letter-spacing: -0.02em; margin: 22px 0 0; }
+    .hero h1 em { color: var(--accent); }
+    .hero .sub { font: italic 400 clamp(1.3rem, 2.4vw, 1.75rem)/1.35 var(--serif); color: var(--ink-2); margin: 26px 0 0; max-width: 30ch; }
+    .hero .fullname { margin-top: 18px; font-size: .9rem; color: var(--ink-3); }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 999px; font: 500 .82rem var(--sans); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; transition: transform .25s ease, background .25s, color .25s; }
+    .btn.dark { background: var(--ink); color: var(--paper); }
+    .btn.dark:hover { background: var(--accent); color: #fff; transform: translateY(-2px); }
+    .btn.line { border: 1px solid var(--ink); color: var(--ink); }
+    .btn.line:hover { background: var(--ink); color: var(--paper); }
+    .btn .arr { transition: transform .25s; }
+    .btn:hover .arr { transform: translateY(3px); }
+    .scroll-hint { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); font: 500 .68rem var(--mono); letter-spacing: .2em; color: var(--ink-3); text-transform: uppercase; }
 
-    /* ---------- Main ---------- */
-    main { padding: 8px 0 96px; min-width: 0; }
-    @media (min-width: 1024px) { main { padding: 80px 0 96px; } }
-    section { scroll-margin-top: 24px; margin-bottom: 96px; }
-    .eyebrow { position: sticky; top: 0; z-index: 3; margin: 0 -20px 22px; padding: 14px 20px; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(10px); font-size: 0.76rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
-    .eyebrow .n { font-family: var(--mono); font-weight: 600; color: var(--accent); letter-spacing: 0; }
-    @media (min-width: 1024px) { .eyebrow { position: static; margin: 0 0 26px; padding: 0; background: none; backdrop-filter: none; color: var(--faint); } }
-    p { margin: 0 0 14px; }
-    .lead { font-size: 1.07rem; color: var(--muted); }
-    .lead strong { color: var(--text); font-weight: 600; }
-    .sub { font-size: 0.76rem; font-weight: 700; color: var(--faint); letter-spacing: .12em; text-transform: uppercase; margin: 32px 0 14px; }
+    /* Orbit art */
+    .art { position: relative; width: min(100%, 520px); aspect-ratio: 1; justify-self: center; }
+    .art svg { width: 100%; height: 100%; overflow: visible; }
+    .orb { fill: none; stroke: var(--orbit); stroke-width: 1; }
+    .orb.dash { stroke-dasharray: 2 7; }
+    .core { fill: var(--ink); }
+    .core-t { fill: var(--paper); font: italic 400 30px var(--serif); }
+    .spin { transform-origin: 260px 260px; animation: spin linear infinite; }
+    .s1 { animation-duration: 38s; } .s2 { animation-duration: 64s; animation-direction: reverse; } .s3 { animation-duration: 92s; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .node { fill: var(--card); stroke: var(--ink); stroke-width: 1.2; }
+    .node.hot { fill: var(--accent); stroke: var(--accent); }
+    .node.sage { fill: var(--sage); stroke: var(--sage); }
+    .lbl { font: 500 11px var(--mono); fill: var(--ink-2); }
+    .counter { transform-box: fill-box; transform-origin: center; animation: spin linear infinite reverse; }
+    .s1 .counter { animation-duration: 38s; } .s2 .counter { animation-duration: 64s; animation-direction: normal; } .s3 .counter { animation-duration: 92s; }
+    .pulse { fill: none; stroke: var(--accent); stroke-width: 1; transform-origin: 260px 260px; animation: pulse 4.5s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(.35); opacity: .8; } 100% { transform: scale(1.25); opacity: 0; } }
 
-    /* Terminal */
-    .term { margin-top: 26px; border-radius: 14px; background: var(--term-bg); color: var(--term-text); box-shadow: var(--shadow); overflow: hidden; border: 1px solid rgba(255,255,255,.06); }
-    .term-bar { display: flex; align-items: center; gap: 7px; padding: 11px 14px; background: rgba(255,255,255,.04); border-bottom: 1px solid rgba(255,255,255,.06); }
-    .term-bar i { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; }
-    .term-bar i:nth-child(2) { background: #febc2e; } .term-bar i:nth-child(3) { background: #28c840; }
-    .term-bar span { margin-left: 8px; font: 500 0.75rem var(--mono); color: #64748b; }
-    .term pre { margin: 0; padding: 16px 18px 18px; font: 400 0.78rem/1.75 var(--mono); overflow-x: auto; white-space: pre; }
-    @media (max-width: 640px) { .term pre { font-size: 0.6rem; padding: 12px 12px 14px; } }
-    .term .l { display: block; opacity: 0; transform: translateY(4px); animation: line .35s ease forwards; }
-    @keyframes line { to { opacity: 1; transform: none; } }
-    .term .p { color: #2dd4bf; } .term .c { color: #e2e8f0; } .term .k { color: #93c5fd; } .term .g { color: #4ade80; } .term .d { color: #64748b; } .term .y { color: #fbbf24; } .term .v { color: #c4b5fd; }
-    .caret { display: inline-block; width: 8px; height: 1.05em; vertical-align: -2px; background: #2dd4bf; animation: blink 1.1s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
+    /* Sections */
+    section { padding: 112px 0; position: relative; }
+    section.band { background: var(--paper-2); }
+    .head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px 48px; margin-bottom: 52px; align-items: end; }
+    @media (min-width: 900px) { .head { grid-template-columns: 200px minmax(0, 1fr); } }
+    .num { font: 500 .76rem var(--mono); letter-spacing: .14em; color: var(--accent); text-transform: uppercase; }
+    .head h2 { font: 400 clamp(2.4rem, 5vw, 3.8rem)/1 var(--serif); letter-spacing: -0.015em; margin: 0; }
+    .head h2 em { color: var(--ink-3); }
+    p { margin: 0 0 18px; }
+    .big { font: 400 clamp(1.5rem, 2.6vw, 2.05rem)/1.35 var(--serif); color: var(--ink); margin-bottom: 26px; }
+    .big em { color: var(--accent); }
+    .muted { color: var(--ink-2); }
 
-    /* Stats */
-    .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
-    @media (min-width: 640px) { .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-    .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 16px 14px; box-shadow: var(--shadow); }
-    .stat b { display: block; font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .stat span { display: block; margin-top: 6px; color: var(--muted); font-size: 0.8rem; line-height: 1.4; }
+    .about { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    @media (min-width: 1000px) { .about { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 64px; } }
+    .facts { border-top: 1px solid var(--ink); margin: 0; }
+    .facts div { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--rule); font-size: .93rem; }
+    .facts dt { font: 500 .7rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding-top: 4px; }
+    .facts dd { margin: 0; }
+    .numbers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 44px; border-top: 1px solid var(--rule); }
+    @media (min-width: 700px) { .numbers { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    .numbers div { padding: 22px 18px 4px 0; }
+    .numbers b { display: block; font: 400 3.4rem/1 var(--serif); }
+    .numbers b sup { font-size: .5em; color: var(--accent); vertical-align: top; margin-left: 2px; }
+    .numbers span { display: block; margin-top: 8px; font-size: .82rem; color: var(--ink-3); }
 
-    /* Cards */
-    .card { position: relative; display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; margin-bottom: 14px; box-shadow: var(--shadow); transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
-    a.card { color: inherit; }
-    a.card:hover, .card.hover:hover { text-decoration: none; transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
-    .card h3 { margin: 0 0 6px; font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; }
-    .card p { color: var(--muted); font-size: 0.95rem; margin: 0 0 10px; }
-    .meta { font-size: 0.85rem; color: var(--faint); font-weight: 400; }
-    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-    .chip { font: 500 0.74rem var(--mono); padding: 3px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }
-    .chip.ok { background: var(--ok-soft); color: var(--ok); }
-    .chip.plain { background: transparent; border: 1px solid var(--line); color: var(--muted); }
-    .pr { font-family: var(--mono); font-size: 0.86em; }
+    .ledger { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+    .ledger li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 24px; padding: 18px 8px; border-bottom: 1px solid var(--rule); transition: background .25s; }
+    @media (min-width: 760px) { .ledger li { grid-template-columns: 104px 220px minmax(0, 1fr) 84px; align-items: baseline; } }
+    .ledger li:hover { background: color-mix(in srgb, var(--accent) 5%, transparent); }
+    .ledger .d { font: 400 .78rem var(--mono); color: var(--ink-3); }
+    .ledger .r { font: 500 .8rem var(--mono); }
+    .ledger .r a { text-decoration: none; color: var(--accent); }
+    .ledger .t { font-size: .98rem; }
+    .ledger .v { font: 500 .76rem var(--mono); color: var(--sage); }
+    @media (min-width: 760px) { .ledger .v { text-align: right; } }
+    .pending { margin-top: 48px; }
+    .pending h3 { font: italic 400 1.7rem var(--serif); margin: 0 0 14px; }
+    .pending ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 40px; }
+    @media (min-width: 760px) { .pending ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pending li { padding: 12px 0; border-bottom: 1px dashed var(--rule); font-size: .92rem; color: var(--ink-2); }
+    .pending li a { font: 500 .78rem var(--mono); text-decoration: none; color: var(--ink); margin-right: 8px; }
+    .pending li a::before { content: "○ "; color: var(--accent); }
 
-    /* Merge timeline */
-    .tl { position: relative; list-style: none; margin: 0; padding: 0 0 0 26px; }
-    .tl::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; border-radius: 2px; background: linear-gradient(var(--accent), var(--accent-2)); opacity: .35; }
-    .tl li { position: relative; padding: 0 0 18px; }
-    .tl li::before { content: ""; position: absolute; left: -24px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 3px solid var(--accent); }
-    .tl li.tf::before { border-color: var(--tf); }
-    .tl .top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 0.8rem; }
-    .tl .date { font: 600 0.76rem var(--mono); color: var(--faint); }
-    .repo { font: 600 0.72rem var(--mono); padding: 2px 8px; border-radius: 6px; }
-    .repo.cdk { background: var(--cdk-soft); color: var(--cdk); }
-    .repo.tf { background: var(--tf-soft); color: var(--tf); }
-    .repo.k8s { background: var(--k8s-soft); color: var(--k8s); }
-    .tl .ttl { display: block; margin-top: 3px; font-size: 0.95rem; color: var(--text); }
-    .tl a.ttl:hover { color: var(--accent); }
-    .rel { font: 500 0.72rem var(--mono); color: var(--ok); background: var(--ok-soft); padding: 2px 8px; border-radius: 999px; }
-
-    .review { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
-    @media (min-width: 760px) { .review { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    .review li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 0.9rem; display: flex; flex-direction: column; gap: 6px; }
-    .review .top { display: flex; align-items: center; gap: 8px; }
-    .review .st { margin-left: auto; font: 500 0.7rem var(--mono); color: var(--cdk); }
-    .review a { font: 600 0.8rem var(--mono); }
-
-    /* Guardian */
-    .feature { padding: 26px; overflow: hidden; }
-    .feature::after { content: ""; position: absolute; inset: -1px; border-radius: 16px; padding: 1px; pointer-events: none;
-      background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 60%, transparent), transparent 40%, color-mix(in srgb, var(--accent-2) 60%, transparent));
-      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
-    .flow { margin: 18px 0 4px; width: 100%; height: auto; display: block; }
-    .flow text { font-family: var(--sans); }
-    .flow .box { fill: var(--bg); stroke: var(--line); }
-    .flow .gbox { fill: var(--accent-soft); stroke: color-mix(in srgb, var(--accent) 50%, var(--line)); }
-    .flow .t1 { fill: var(--text); font-size: 13px; font-weight: 700; }
-    .flow .t2 { fill: var(--muted); font-size: 11px; }
-    .flow .gate { fill: var(--surface); stroke: var(--line); }
-    .flow .gt { fill: var(--text); font-size: 10.5px; font-weight: 600; }
-    .flow .arrow { stroke: var(--accent); stroke-width: 2; fill: none; stroke-dasharray: 5 5; animation: dash 1.2s linear infinite; }
-    .flow .head { fill: var(--accent); }
+    .feature { background: var(--card); border: 1px solid var(--rule); border-radius: 22px; padding: clamp(24px, 4vw, 44px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    @media (min-width: 980px) { .feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; } }
+    .feature h3 { font: 400 clamp(2rem, 3.6vw, 2.8rem)/1.05 var(--serif); margin: 10px 0 16px; }
+    .feature h3 a { text-decoration: none; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .tag { font: 500 .72rem var(--mono); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2); text-decoration: none; }
+    a.tag:hover { border-color: var(--accent); color: var(--accent); }
+    .flow { width: 100%; height: auto; display: block; }
+    .flow .b { fill: var(--paper); stroke: var(--rule); }
+    .flow .g { fill: color-mix(in srgb, var(--accent) 7%, var(--card)); stroke: color-mix(in srgb, var(--accent) 45%, var(--rule)); }
+    .flow .gate { fill: var(--card); stroke: var(--rule); }
+    .flow .t1 { font: italic 400 22px var(--serif); fill: var(--ink); }
+    .flow .t2 { font: 400 10.5px var(--mono); fill: var(--ink-3); }
+    .flow .gt { font: 500 11px var(--sans); fill: var(--ink); }
+    .flow .gn { font: 500 10px var(--mono); fill: var(--accent); }
+    .flow .ln { stroke: var(--accent); stroke-width: 1.5; fill: none; stroke-dasharray: 4 6; animation: dash 1.4s linear infinite; }
+    .flow .hd { fill: var(--accent); }
     @keyframes dash { to { stroke-dashoffset: -20; } }
 
-    /* Experience */
-    .xp { position: relative; list-style: none; margin: 0; padding: 0; }
-    .xp li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 0 16px; padding-bottom: 26px; position: relative; }
-    .xp li:not(:last-child)::after { content: ""; position: absolute; left: 21px; top: 48px; bottom: 4px; width: 2px; background: var(--line); }
-    .org-badge { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font: 800 0.85rem var(--sans); color: #fff; letter-spacing: .02em; }
-    .ob-ev { background: linear-gradient(135deg, #7c3aed, #db2777); }
-    .ob-trp { background: linear-gradient(135deg, #1e3a8a, #2563eb); }
-    .ob-vz { background: linear-gradient(135deg, #dc2626, #111827); }
-    .ob-fca { background: linear-gradient(135deg, #334155, #64748b); }
-    .xp h3 { margin: 0; font-size: 1.02rem; font-weight: 700; }
-    .xp .org { color: var(--muted); font-weight: 500; }
-    .xp .when { font: 600 0.74rem var(--mono); color: var(--faint); margin-top: 2px; }
-    .xp p { color: var(--muted); font-size: 0.94rem; margin: 8px 0 0; }
+    .xp { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+    .xp li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px 32px; padding: 28px 0; border-bottom: 1px solid var(--rule); }
+    @media (min-width: 860px) { .xp li { grid-template-columns: 190px minmax(0, 1fr); } }
+    .xp .when { font: 400 .8rem var(--mono); color: var(--ink-3); padding-top: 8px; }
+    .xp h3 { margin: 0; font: 400 1.7rem/1.15 var(--serif); }
+    .xp .co { font-size: .92rem; color: var(--accent-ink); margin-top: 4px; }
+    .xp .co span { color: var(--ink-3); }
+    .xp p { color: var(--ink-2); margin: 12px 0 0; font-size: .97rem; max-width: 68ch; }
 
-    /* Lists & grids */
-    .grid2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
-    @media (min-width: 760px) { .grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    .mini { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: block; color: inherit; transition: transform .25s ease, border-color .25s ease; }
-    a.mini:hover { text-decoration: none; transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
-    .mini .src { font: 600 0.7rem var(--mono); letter-spacing: .04em; text-transform: uppercase; }
-    .src.hn { color: #16a34a; } .src.dz { color: #ea580c; } .src.md { color: var(--muted); } .src.ieee { color: var(--accent); } .src.talk { color: var(--accent-2); }
-    .mini .t { display: block; margin-top: 6px; font-weight: 600; font-size: 0.95rem; line-height: 1.45; color: var(--text); }
-    .mini .v { display: block; margin-top: 6px; color: var(--muted); font-size: 0.84rem; }
-    .note { margin-top: 14px; font-size: 0.86rem; color: var(--muted); display: flex; gap: 8px; align-items: flex-start; }
-    .note b { color: var(--text); font-weight: 600; }
+    .grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 18px; overflow: hidden; }
+    @media (min-width: 760px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .cell { background: var(--card); padding: 24px 26px; display: block; text-decoration: none; transition: background .25s; }
+    a.cell:hover { background: color-mix(in srgb, var(--accent) 6%, var(--card)); color: inherit; }
+    .cell .src { font: 500 .7rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+    .cell .tt { display: block; font: 400 1.35rem/1.25 var(--serif); margin-top: 10px; }
+    a.cell:hover .tt { color: var(--accent); }
+    .cell .vv { display: block; margin-top: 8px; font-size: .86rem; color: var(--ink-3); }
+    .aside { margin-top: 22px; font-size: .92rem; color: var(--ink-2); }
+    .aside em { font: italic 400 1.15rem var(--serif); color: var(--accent); }
+    .h3 { font: italic 400 1.7rem var(--serif); margin: 56px 0 18px; }
 
-    .list { list-style: none; margin: 0; padding: 0; }
-    .list li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 0.94rem; }
-    .list li:last-child { border-bottom: 1px solid var(--line); }
-    .list .t { font-weight: 600; color: var(--text); }
-    .list .v { display: block; color: var(--muted); font-size: 0.87rem; }
-    .two { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 40px; }
-    @media (min-width: 760px) { .two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .plain { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+    .plain li { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+    .plain .k { font-weight: 600; }
+    .plain .s { display: block; color: var(--ink-2); font-size: .92rem; margin-top: 2px; }
+    .cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px 56px; }
+    @media (min-width: 900px) { .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-    footer { color: var(--faint); font-size: 0.85rem; border-top: 1px solid var(--line); padding-top: 24px; }
+    .contact { padding: 140px 0 120px; text-align: center; }
+    .contact .num { display: block; margin-bottom: 18px; }
+    .contact h2 { font: 400 clamp(2.8rem, 7.5vw, 6.2rem)/.98 var(--serif); margin: 0 auto; max-width: 14ch; letter-spacing: -0.02em; }
+    .contact h2 em { color: var(--accent); }
+    .contact p { color: var(--ink-2); margin: 24px auto 0; max-width: 46ch; }
+    .contact .cta { justify-content: center; }
+    .elsewhere { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; margin-top: 44px; font-size: .9rem; color: var(--ink-2); }
+    footer { border-top: 1px solid var(--rule); padding: 28px 0 40px; font-size: .82rem; color: var(--ink-3); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
 
-    /* Reveal on scroll */
-    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
-    .reveal.in { opacity: 1; transform: none; }
+    .js .rv { opacity: 0; transform: translateY(22px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+    .js .rv.in { opacity: 1; transform: none; }
+    .js .hero .rv { transition-delay: calc(var(--i, 0) * 120ms); }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .term .l { opacity: 1; transform: none; animation: none; }
-      .flow .arrow, .status i, .caret { animation: none; }
+      .js .rv { opacity: 1; transform: none; transition: none; }
+      .spin, .counter, .pulse, .flow .ln { animation: none; }
     }
-
     @media print {
-      :root, :root[data-theme="dark"] { --bg: #fff; --surface: #fff; --text: #000; --muted: #333; --faint: #555; --line: #ccc; --accent: #000; --accent-2: #000; --shadow: none; }
-      body { background: #fff; }
-      .glow, .nav, .theme, .skip, .term, .status, .flow { display: none !important; }
-      .layout { display: block; max-width: none; padding: 0; }
-      .side { position: static; height: auto; padding: 0 0 16px; }
-      .role, .stat b { color: #000; background: none; -webkit-text-fill-color: #000; }
-      .eyebrow { position: static; background: none; padding: 0; margin: 0 0 10px; }
-      main { padding: 0; }
-      section { margin-bottom: 26px; }
-      .reveal { opacity: 1; transform: none; }
-      .card, .stat, .mini, .tl li, .xp li, .review li, .list li { break-inside: avoid; box-shadow: none; }
+      :root, :root[data-theme="dark"] { --paper: #fff; --paper-2: #fff; --card: #fff; --ink: #000; --ink-2: #222; --ink-3: #555; --rule: #bbb; --accent: #000; --accent-ink: #000; --sage: #000; }
+      body::before, .bar, .art, .scroll-hint, .cta, .flow, .tog { display: none !important; }
+      .hero { min-height: 0; padding: 0 0 24px; }
+      section, .contact { padding: 24px 0; }
+      .js .rv { opacity: 1; transform: none; }
+      .ledger li, .xp li, .cell, .plain li, .facts div { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
-<div class="glow" aria-hidden="true"></div>
-<a class="skip" href="#content">Skip to content</a>
-<div class="layout">
-  <header class="side">
-    <div class="mono-badge" aria-hidden="true">SS</div>
-    <h1>Siva Sai Krishna Suryadevara</h1>
-    <p class="role">Senior DevOps Engineer</p>
-    <p class="pitch">Cloud platforms, Kubernetes on AWS and container security. I fix the infrastructure tools I use, upstream.</p>
-    <span class="status"><i></i>Open-source contributor · AWS CDK · Terraform</span>
-    <nav class="nav" aria-label="Sections">
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">Siva<i></i></a>
+    <nav class="links" aria-label="Sections">
       <a href="#about">About</a>
       <a href="#open-source">Open source</a>
-      <a href="#projects">Projects</a>
+      <a href="#guardian">Guardian</a>
       <a href="#experience">Experience</a>
-      <a href="#writing">Writing &amp; talks</a>
+      <a href="#writing">Writing</a>
       <a href="#research">Research</a>
-      <a href="#recognition">Review &amp; credentials</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <div class="social">
-      <a href="https://github.com/SivaSaiKrishnaSuryadevara">GitHub</a>
-      <a href="https://www.linkedin.com/in/siva-sai-krishna-s-5a8677186/">LinkedIn</a>
-      <a href="https://orcid.org/0009-0009-0674-2658">ORCID</a>
-      <a href="https://ieeexplore.ieee.org/author/924441199934166">IEEE Xplore</a>
-      <a href="https://hackernoon.com/u/sivasaikrishna">HackerNoon</a>
-      <a href="https://dzone.com/users/5599475/siva-sai-krishna-suryadevara.html">DZone</a>
-      <a href="https://medium.com/@sivasaikrishna.suryadevara">Medium</a>
+    <button class="tog" id="theme" type="button" aria-label="Toggle light and dark theme">◐</button>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="kicker rv" style="--i:0">Senior DevOps Engineer · Maryland, USA</div>
+      <h1 class="rv" style="--i:1">Hello, I'm <em>Siva.</em></h1>
+      <p class="sub rv" style="--i:2">I build cloud platforms on AWS, and fix the infrastructure tools I use, upstream.</p>
+      <p class="fullname rv" style="--i:3">Siva Sai Krishna Suryadevara, SMIEEE</p>
+      <div class="cta rv" style="--i:4">
+        <a class="btn dark" href="#about">Discover more <span class="arr">↓</span></a>
+        <a class="btn line" href="https://github.com/SivaSaiKrishnaSuryadevara">GitHub</a>
+      </div>
     </div>
-    <button class="theme" type="button" id="theme" aria-label="Toggle color theme">◐ Toggle theme</button>
-  </header>
-
-  <main id="content">
-    <!-- About -->
-    <section id="about" aria-label="About">
-      <h2 class="eyebrow"><span class="n">01</span> About</h2>
-      <p class="lead">I'm a senior DevOps engineer working on <strong>cloud platforms, Kubernetes on AWS and container security</strong>, with a background in enterprise Adobe Experience Manager (AEM) platforms in regulated financial services and life sciences.</p>
-      <p class="lead">I contribute fixes upstream to the AWS and Kubernetes infrastructure-as-code tools I use, most of them found by comparing the IAM policies these tools ship with the policies published by the drivers they configure. I also build <a href="https://github.com/SivaSaiKrishnaSuryadevara/docker-mcp-guardian">docker-mcp-guardian</a>, an MCP server that lets AI agents inspect Docker without controlling it.</p>
-
-      <div class="term" role="img" aria-label="Terminal listing merged upstream pull requests and the releases that shipped them">
-        <div class="term-bar"><i></i><i></i><i></i><span>~/oss — merged upstream</span></div>
-<pre><span class="l" style="animation-delay:.1s"><span class="p">$</span> <span class="c">gh search prs --author SivaSaiKrishnaSuryadevara --merged</span></span><span class="l" style="animation-delay:.5s"><span class="y">aws/aws-cdk</span>           <span class="k">#39428</span>  graviton nodes get an x86_64 ami   <span class="g">v2.276.0</span></span><span class="l" style="animation-delay:.65s"><span class="y">aws/aws-cdk</span>           <span class="k">#39411</span>  alb controller oidc rbac           <span class="g">v2.276.0</span></span><span class="l" style="animation-delay:.8s"><span class="y">aws/aws-cdk</span>           <span class="k">#39410</span>  null helm values outside ts        <span class="g">v2.275.0</span></span><span class="l" style="animation-delay:.95s"><span class="v">terraform-aws-iam</span>     <span class="k">#673</span>    lb controller sg quota permission  <span class="g">v6.11.3</span></span><span class="l" style="animation-delay:1.1s"><span class="v">terraform-aws-iam</span>     <span class="k">#672</span>    efs csi TagResource condition      <span class="g">v6.11.2</span></span><span class="l" style="animation-delay:1.25s"><span class="v">terraform-aws-iam</span>     <span class="k">#665</span>    missing ebs csi permissions        <span class="g">v6.10.0</span></span><span class="l" style="animation-delay:1.4s"><span class="v">terraform-aws-iam</span>     <span class="k">#664</span>    efs csi s3 files permissions       <span class="g">v6.11.0</span></span><span class="l" style="animation-delay:1.55s"><span class="v">eks-pod-identity</span>      <span class="k">#71</span>     efs csi s3 files permissions       <span class="g">v2.11.0</span></span><span class="l" style="animation-delay:1.8s"><span class="d"># 10 fixes released across aws-cdk and terraform-aws-modules</span></span><span class="l" style="animation-delay:2s"><span class="p">$</span> <span class="caret"></span></span></pre>
-      </div>
-
-      <div class="stats" role="list">
-        <div class="stat" role="listitem"><b data-to="16">16</b><span>Years in software engineering</span></div>
-        <div class="stat" role="listitem"><b data-to="8" data-suffix="+">8+</b><span>Years in DevOps</span></div>
-        <div class="stat" role="listitem"><b data-to="10">10</b><span>Upstream fixes released</span></div>
-        <div class="stat" role="listitem"><b data-to="5">5</b><span>IEEE conference papers</span></div>
-      </div>
-    </section>
-
-    <!-- Open source -->
-    <section id="open-source" aria-label="Open source" class="reveal">
-      <h2 class="eyebrow"><span class="n">02</span> Open source</h2>
-      <p class="sub" style="margin-top:0">Merged and released</p>
-      <ol class="tl">
-        <li class="tf"><div class="top"><span class="date">2026-12-01</span><span class="repo tf">terraform-aws-eks-pod-identity</span><span class="rel">v2.12.0</span></div><span class="ttl"><a class="pr" href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/75">#75</a> and <a class="pr" href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/76">#76</a> included by the maintainer in #77: policies aligned with upstream projects</span></li>
-        <li class="tf"><div class="top"><span class="date">2026-11-25</span><span class="repo tf">terraform-aws-iam</span><a class="pr" href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/673">#673</a><span class="rel">v6.11.3</span></div><span class="ttl">Add <code>ec2:ValidateSecurityGroupQuotasForInterface</code> to the load balancer controller policy</span></li>
-        <li class="tf"><div class="top"><span class="date">2026-11-23</span><span class="repo tf">terraform-aws-iam</span><a class="pr" href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/672">#672</a><span class="rel">v6.11.2</span></div><span class="ttl">Align the EFS CSI <code>TagResource</code> condition with the upstream policy (reported privately)</span></li>
-        <li class="tf"><div class="top"><span class="date">2026-11-16</span><span class="repo tf">terraform-aws-iam</span><a class="pr" href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/665">#665</a><a class="pr" href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/664">#664</a><span class="rel">v6.10.0 · v6.11.0</span></div><span class="ttl">Missing EBS CSI driver permissions; S3 Files permissions for the EFS CSI policy</span></li>
-        <li class="tf"><div class="top"><span class="date">2026-11-16</span><span class="repo tf">terraform-aws-eks-pod-identity</span><a class="pr" href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/71">#71</a><span class="rel">v2.11.0</span></div><span class="ttl">S3 Files permissions for the <code>aws_efs_csi</code> policy</span></li>
-        <li><div class="top"><span class="date">2026-11-09</span><span class="repo cdk">aws-cdk</span><a class="pr" href="https://github.com/aws/aws-cdk/pull/39428">#39428</a><span class="rel">v2.276.0</span></div><span class="ttl">Self-managed nodes on newer Graviton instance types got an x86_64 AMI</span></li>
-        <li><div class="top"><span class="date">2026-11-02</span><span class="repo cdk">aws-cdk</span><a class="pr" href="https://github.com/aws/aws-cdk/pull/39411">#39411</a><span class="rel">v2.276.0</span></div><span class="ttl">Document the RBAC needed for ALB controller OIDC authentication</span></li>
-        <li><div class="top"><span class="date">2026-10-25</span><span class="repo cdk">aws-cdk</span><a class="pr" href="https://github.com/aws/aws-cdk/pull/39410">#39410</a><span class="rel">v2.275.0</span></div><span class="ttl">Explain how to pass null Helm chart values from non-TypeScript languages</span></li>
-      </ol>
-
-      <p class="sub">In review</p>
-      <ul class="review">
-        <li><div class="top"><span class="repo cdk">aws-cdk</span><a href="https://github.com/aws/aws-cdk/pull/39476">#39476</a><span class="st">● open</span></div>Amazon Linux 2023 for self-managed auto scaling group capacity</li>
-        <li><div class="top"><span class="repo cdk">aws-cdk</span><a href="https://github.com/aws/aws-cdk/pull/39697">#39697</a><span class="st">● open</span></div>Fargate profile deletion fails after its creation is cancelled</li>
-        <li><div class="top"><span class="repo cdk">aws-cdk</span><a href="https://github.com/aws/aws-cdk/pull/39972">#39972</a><span class="st">● open</span></div><span><code>clusterLogging: []</code> fails cluster creation and blocks version updates</span></li>
-        <li><div class="top"><span class="repo cdk">aws-cdk</span><a href="https://github.com/aws/aws-cdk/pull/39675">#39675</a><span class="st">● open</span></div><span>Windows node group roles missing the <code>eks:kube-proxy-windows</code> group</span></li>
-        <li><div class="top"><span class="repo k8s">eksctl</span><a href="https://github.com/eksctl-io/eksctl/pull/8907">#8907</a><span class="st">● open</span></div>Missing EFS CSI driver permissions in the well-known policy</li>
-        <li><div class="top"><span class="repo k8s">cdk-eks-blueprints</span><a href="https://github.com/awslabs/cdk-eks-blueprints/pull/1264">#1264</a><span class="st">● open</span></div>Sync EBS and EFS CSI driver IAM policies with upstream</li>
-      </ul>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" aria-label="Projects" class="reveal">
-      <h2 class="eyebrow"><span class="n">03</span> Projects</h2>
-      <div class="card feature">
-        <h3><a href="https://github.com/SivaSaiKrishnaSuryadevara/docker-mcp-guardian">docker-mcp-guardian</a> <span class="meta">· Python · MIT</span></h3>
-        <p>An MCP server that gives AI coding agents visibility into Docker without control over it. Nine fixed tools; environment variable values withheld; the one write action, a restart, is off by default and checked against deny and allow lists on Docker's resolved container name. It fails closed when no acceptable Docker endpoint exists, and release images are signed with Sigstore cosign and carry build provenance.</p>
-        <svg class="flow" viewBox="0 0 640 150" role="img" aria-label="AI agent calls Guardian, which applies a write gate, input validation and a name guard, and bounded scans before reaching the Docker daemon">
-          <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
-          <rect class="box" x="4" y="40" width="130" height="70" rx="12"/>
-          <text class="t1" x="69" y="70" text-anchor="middle">AI agent</text>
-          <text class="t2" x="69" y="88" text-anchor="middle">Claude · Cursor · VS Code</text>
-          <path class="arrow" d="M140 75 H196" marker-end="url(#ah)"/>
-          <rect class="gbox" x="202" y="10" width="250" height="130" rx="14"/>
-          <text class="t1" x="327" y="34" text-anchor="middle">Guardian</text>
-          <rect class="gate" x="218" y="46" width="218" height="24" rx="7"/><text class="gt" x="230" y="62">① Write gate · off by default</text>
-          <rect class="gate" x="218" y="76" width="218" height="24" rx="7"/><text class="gt" x="230" y="92">② Input validation · name guard</text>
-          <rect class="gate" x="218" y="106" width="218" height="24" rx="7"/><text class="gt" x="230" y="122">③ Bounded scans · fail closed</text>
-          <path class="arrow" d="M458 75 H500" marker-end="url(#ah)"/>
-          <rect class="box" x="506" y="40" width="130" height="70" rx="12"/>
-          <text class="t1" x="571" y="70" text-anchor="middle">Docker daemon</text>
-          <text class="t2" x="571" y="88" text-anchor="middle">rootless preferred</text>
-        </svg>
-        <div class="chips">
-          <a class="chip" href="https://pypi.org/project/docker-mcp-guardian/">PyPI</a>
-          <a class="chip" href="https://registry.modelcontextprotocol.io/v0/servers?search=docker-mcp-guardian">Official MCP Registry</a>
-          <a class="chip" href="https://glama.ai/mcp/servers/SivaSaiKrishnaSuryadevara/docker-mcp-guardian">Glama · 20 Best Docker MCP Servers (Dec 2026)</a>
-          <span class="chip ok">cosign-signed releases</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience" aria-label="Experience" class="reveal">
-      <h2 class="eyebrow"><span class="n">04</span> Experience</h2>
-      <ol class="xp">
-        <li><div class="org-badge ob-ev" aria-hidden="true">EV</div><div>
-          <h3>Senior DevOps Engineer <span class="org">· Evinova (AstraZeneca)</span></h3>
-          <div class="when">Mar 2026 – Present · Full-time · Gaithersburg, MD</div>
-          <p>Cloud platform infrastructure for life sciences and digital health platforms under GxP, HIPAA and GDPR compliance.</p>
-        </div></li>
-        <li><div class="org-badge ob-trp" aria-hidden="true">TR</div><div>
-          <h3>Sr. AWS DevOps &amp; AEM Cloud Engineer <span class="org">· T. Rowe Price</span></h3>
-          <div class="when">Jun 2022 – Mar 2026 · Contract · Hybrid</div>
-          <p>Led the modernization of Adobe Experience Manager from 6.5 to AEM as a Cloud Service (AEMaaCS), driving scalability and automation across enterprise clusters.</p>
-          <div class="chips"><span class="chip plain">AEMaaCS</span><span class="chip plain">AWS</span></div>
-        </div></li>
-        <li><div class="org-badge ob-vz" aria-hidden="true">VZ</div><div>
-          <h3>Sr. AWS DevOps &amp; AEM Cloud Engineer <span class="org">· Verizon</span></h3>
-          <div class="when">Jul 2021 – May 2022 · Contract · Remote</div>
-          <p>Managed enterprise AEM environments (author, publish, dispatcher, CDN) for performance, reliability and security; automated deployments with Cloud Manager pipelines, GitLab CI/CD and AWS infrastructure.</p>
-          <div class="chips"><span class="chip plain">AEM</span><span class="chip plain">Cloud Manager</span><span class="chip plain">GitLab CI/CD</span><span class="chip plain">AWS</span></div>
-        </div></li>
-        <li><div class="org-badge ob-trp" aria-hidden="true">TR</div><div>
-          <h3>Sr. AEM DevOps Engineer <span class="org">· T. Rowe Price</span></h3>
-          <div class="when">Jun 2019 – Jun 2021 · Contract · Owings Mills, MD</div>
-          <p>Led the AEM 6.4 → 6.5 upgrade with zero downtime and introduced CI/CD automation with GitLab and Cloud Manager, reducing deployment time from hours to minutes. Built centralized observability dashboards in Splunk.</p>
-          <div class="chips"><span class="chip plain">AEM 6.5</span><span class="chip plain">GitLab</span><span class="chip plain">Cloud Manager</span><span class="chip plain">Splunk</span></div>
-        </div></li>
-        <li><div class="org-badge ob-fca" aria-hidden="true">FC</div><div>
-          <h3>AEM DevOps Engineer <span class="org">· Fiat Chrysler Automobiles</span></h3>
-          <div class="when">May 2018 – May 2019 · Contract · Auburn Hills, MI</div>
-          <p>Migrated AEM platforms from 6.3 to 6.4 and refactored legacy components for Touch UI using HTL and Sling Models. Automated deployments, cache flushes and CDN routing with Akamai.</p>
-          <div class="chips"><span class="chip plain">AEM 6.4</span><span class="chip plain">HTL</span><span class="chip plain">Sling Models</span><span class="chip plain">Akamai</span></div>
-        </div></li>
-      </ol>
-    </section>
-
-    <!-- Writing & talks -->
-    <section id="writing" aria-label="Writing and talks" class="reveal">
-      <h2 class="eyebrow"><span class="n">05</span> Writing &amp; talks</h2>
-      <div class="grid2">
-        <a class="mini" href="https://hackernoon.com/dont-hand-claude-your-docker-socket-build-it-a-guarded-one"><span class="src hn">HackerNoon · Oct 2026</span><span class="t">Don't Hand Claude Your Docker Socket: Build It a Guarded One</span></a>
-        <a class="mini" href="https://hackernoon.com/hardening-production-multi-container-topologies-with-docker-compose-v2"><span class="src hn">HackerNoon · Nov 2026</span><span class="t">Hardening Production Multi-Container Topologies with Docker Compose v2</span></a>
-        <a class="mini" href="https://hackernoon.com/taming-autonomous-ai-agents-with-rootless-docker"><span class="src hn">HackerNoon · Nov 2026</span><span class="t">Taming Autonomous AI Agents with Rootless Docker</span></a>
-        <a class="mini" href="https://dzone.com/articles/automated-docker-build-fixes"><span class="src dz">DZone · Nov 2026</span><span class="t">Building a Self-Healing Docker CI Gatekeeper With BuildKit</span></a>
-      </div>
-      <p class="note">★ <span><b>Listed first among HackerNoon's Software Engineering top writers</b> on 28 November 2026. Also <a href="https://medium.com/@sivasaikrishna.suryadevara">17 articles on Medium</a> on Adobe Experience Manager architecture, migration and headless delivery.</span></p>
-
-      <p class="sub">Talks</p>
-      <div class="grid2">
-        <div class="mini"><span class="src talk">Keynote · Oct 2025</span><span class="t">The Future of Intelligent Digital Experience Platforms</span><span class="v">CIMA 2025, NIT Puducherry</span></div>
-        <div class="mini"><span class="src talk">Invited speaker · Oct 2025</span><span class="t">International Conference on Artificial Intelligence and Networking (ICAIN 2025)</span><span class="v">BITS Pilani Dubai Campus</span></div>
-        <div class="mini"><span class="src talk">Speaker · Dec 2025</span><span class="t">Building Scalable and Modern Digital Experiences Using Adobe Experience Manager</span><span class="v">Global Artificial Intelligence Virtual Conference</span></div>
-        <div class="mini"><span class="src talk">Invited speaker · Nov 2023</span><span class="t">International Conference on Computing and Communication Networks (ICCCNet 2023)</span><span class="v">Manchester Metropolitan University</span></div>
-      </div>
-    </section>
-
-    <!-- Research -->
-    <section id="research" aria-label="Research" class="reveal">
-      <h2 class="eyebrow"><span class="n">06</span> Research</h2>
-      <div class="grid2">
-        <a class="mini" href="https://doi.org/10.1109/ICNPCV69434.2026.11708749"><span class="src ieee">IEEE · ICNPCV 2026</span><span class="t">Distributed Data Processing Frameworks for Real-Time Analytics Systems</span></a>
-        <a class="mini" href="https://doi.org/10.1109/ICNPCV69434.2026.11708990"><span class="src ieee">IEEE · ICNPCV 2026</span><span class="t">Language Model-Based Cyber Threat Intelligence Systems</span></a>
-        <a class="mini" href="https://doi.org/10.1109/I3CTCON68242.2026.11507837"><span class="src ieee">IEEE · I3CTCON 2026</span><span class="t">Cognitive AI Orchestration for Autonomous Edge-Cloud Continuums</span></a>
-        <a class="mini" href="https://doi.org/10.1109/ICSFT66733.2026.11506646"><span class="src ieee">IEEE · ICSFT 2026</span><span class="t">Multi-Cloud Program Management for Large Scale Deployment</span></a>
-        <a class="mini" href="https://doi.org/10.1109/ICEEI68459.2025.11330686"><span class="src ieee">IEEE · ICEEI 2025</span><span class="t">Deep Reinforcement Policy for Coordinating Cooperative Autonomous Vehicles at Highway Intersection Merges</span></a>
-      </div>
-
-      <p class="sub">Patents and intellectual property</p>
-      <ul class="list">
-        <li><span class="t">Indian Patent Application 202641038921</span><span class="v">Sole inventor. A System and Method for Predictive CI/CD Failure Prevention and Automated Remediation Using Large-Language Models. Filed 29 March 2026, published 10 April 2026, awaiting examination.</span></li>
-        <li><span class="t">UK Registered Design 6528756</span><span class="v">Co-proprietor with Satyendra Kumar Vanapalli. Desk-Mounted Computer Display Unit for Pipeline and Sales Data. Registered 24 May 2026.</span></li>
-      </ul>
-    </section>
-
-    <!-- Review & credentials -->
-    <section id="recognition" aria-label="Peer review and credentials" class="reveal">
-      <h2 class="eyebrow"><span class="n">07</span> Review &amp; credentials</h2>
-      <div class="two">
-        <div>
-          <p class="sub" style="margin-top:0">Peer review and judging</p>
-          <ul class="list">
-            <li><span class="t">Journal peer reviewer</span><span class="v">Elsevier (Engineering Applications of Artificial Intelligence; Data in Brief) and Springer Nature (Discover Artificial Intelligence)</span></li>
-            <li><span class="t">IEEE Senior Member review panel</span><span class="v">Panelist, IEEE Admission and Advancement Committee, Region 2 · November 2026</span></li>
-            <li><span class="t">Project evaluator</span><span class="v">Kennesaw State University C-Day Research Showcase · April 2025</span></li>
-          </ul>
-        </div>
-        <div>
-          <p class="sub">Credentials and education</p>
-          <ul class="list">
-            <li><span class="t">IEEE Senior Member</span><span class="v">SMIEEE</span></li>
-            <li><span class="t">Fellow, Soft Computing Research Society</span><span class="v">FSCRS</span></li>
-            <li><span class="t">Adobe Certified Expert</span><span class="v">AEM Sites Developer</span></li>
-            <li><span class="t">M.S. Computer Science</span><span class="v">Sacred Heart University, USA · 2013 – 2014</span></li>
-            <li><span class="t">Bachelor's, Electrical, Electronics and Communications Engineering</span><span class="v">JNTUH College of Engineering Hyderabad, India · 2005 – 2009</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      <p>© <span id="y">2026</span> Siva Sai Krishna Suryadevara · Last updated December 2026</p>
-    </footer>
-  </main>
+    <div class="art rv" style="--i:2" aria-hidden="true">
+      <svg viewBox="0 0 520 520">
+        <circle class="orb" cx="260" cy="260" r="110"/>
+        <circle class="orb dash" cx="260" cy="260" r="170"/>
+        <circle class="orb" cx="260" cy="260" r="232"/>
+        <circle class="pulse" cx="260" cy="260" r="200"/>
+        <g class="spin s1">
+          <g transform="translate(370 260)"><g class="counter"><circle class="node hot" r="9"/><text class="lbl" x="16" y="4">cdk</text></g></g>
+          <g transform="translate(150 260)"><g class="counter"><circle class="node" r="7"/><text class="lbl" x="14" y="4">eks</text></g></g>
+        </g>
+        <g class="spin s2">
+          <g transform="translate(260 90)"><g class="counter"><circle class="node sage" r="8"/><text class="lbl" x="15" y="4">terraform</text></g></g>
+          <g transform="translate(407 345)"><g class="counter"><circle class="node" r="6"/><text class="lbl" x="13" y="4">iam</text></g></g>
+          <g transform="translate(113 345)"><g class="counter"><circle class="node" r="6"/><text class="lbl" x="13" y="4">aws</text></g></g>
+        </g>
+        <g class="spin s3">
+          <g transform="translate(28 260)"><g class="counter"><circle class="node hot" r="8"/><text class="lbl" x="15" y="4">docker</text></g></g>
+          <g transform="translate(424 96)"><g class="counter"><circle class="node" r="6"/><text class="lbl" x="13" y="4">mcp</text></g></g>
+          <g transform="translate(424 424)"><g class="counter"><circle class="node sage" r="7"/><text class="lbl" x="14" y="4">k8s</text></g></g>
+        </g>
+        <circle class="core" cx="260" cy="260" r="46"/>
+        <text class="core-t" x="260" y="270" text-anchor="middle">s</text>
+      </svg>
+    </div>
+  </div>
+  <div class="scroll-hint">scroll</div>
 </div>
+
+<main>
+  <section id="about">
+    <div class="wrap">
+      <div class="head rv"><span class="num">01 — About</span><h2>A little about <em>me</em></h2></div>
+      <div class="about">
+        <div class="rv">
+          <p class="big">I work on <em>cloud platforms, Kubernetes on AWS and container security</em>, after years running enterprise Adobe Experience Manager platforms in regulated financial services and life sciences.</p>
+          <p class="muted">I contribute fixes upstream to the AWS and Kubernetes infrastructure-as-code tools I use, most of them found by comparing the IAM policies these tools ship with the policies published by the drivers they configure. I also build <a href="https://github.com/SivaSaiKrishnaSuryadevara/docker-mcp-guardian">docker-mcp-guardian</a>, an MCP server that lets AI agents inspect Docker without controlling it.</p>
+        </div>
+        <dl class="facts rv">
+          <div><dt>Name</dt><dd>Siva Sai Krishna Suryadevara</dd></div>
+          <div><dt>Role</dt><dd>Senior DevOps Engineer</dd></div>
+          <div><dt>Currently</dt><dd>Evinova (AstraZeneca)</dd></div>
+          <div><dt>Based in</dt><dd>Maryland, USA</dd></div>
+          <div><dt>Focus</dt><dd>AWS · EKS · IaC · container security</dd></div>
+          <div><dt>Member</dt><dd>IEEE Senior Member</dd></div>
+        </dl>
+      </div>
+      <div class="numbers rv">
+        <div><b>16</b><span>years in software engineering</span></div>
+        <div><b>8<sup>+</sup></b><span>years in DevOps</span></div>
+        <div><b>10</b><span>upstream fixes released</span></div>
+        <div><b>5</b><span>IEEE conference papers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="open-source" class="band">
+    <div class="wrap">
+      <div class="head rv"><span class="num">02 — Open source</span><h2>Fixes that <em>shipped</em></h2></div>
+      <ol class="ledger rv">
+        <li><span class="d">2026-12-01</span><span class="r">pod-identity <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/75">#75</a> <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/76">#76</a></span><span class="t">Included by the maintainer in #77: policies aligned with upstream projects</span><span class="v">v2.12.0</span></li>
+        <li><span class="d">2026-11-25</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/673">#673</a></span><span class="t">Add <code>ec2:ValidateSecurityGroupQuotasForInterface</code> to the load balancer controller policy</span><span class="v">v6.11.3</span></li>
+        <li><span class="d">2026-11-23</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/672">#672</a></span><span class="t">Align the EFS CSI <code>TagResource</code> condition with upstream (reported privately)</span><span class="v">v6.11.2</span></li>
+        <li><span class="d">2026-11-16</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/664">#664</a></span><span class="t">S3 Files permissions for the EFS CSI policy</span><span class="v">v6.11.0</span></li>
+        <li><span class="d">2026-11-16</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/665">#665</a></span><span class="t">Missing EBS CSI driver permissions</span><span class="v">v6.10.0</span></li>
+        <li><span class="d">2026-11-16</span><span class="r">pod-identity <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/71">#71</a></span><span class="t">S3 Files permissions for the <code>aws_efs_csi</code> policy</span><span class="v">v2.11.0</span></li>
+        <li><span class="d">2026-11-09</span><span class="r">aws-cdk <a href="https://github.com/aws/aws-cdk/pull/39428">#39428</a></span><span class="t">Self-managed nodes on newer Graviton instance types got an x86_64 AMI</span><span class="v">v2.276.0</span></li>
+        <li><span class="d">2026-11-02</span><span class="r">aws-cdk <a href="https://github.com/aws/aws-cdk/pull/39411">#39411</a></span><span class="t">Document the RBAC needed for ALB controller OIDC authentication</span><span class="v">v2.276.0</span></li>
+        <li><span class="d">2026-10-25</span><span class="r">aws-cdk <a href="https://github.com/aws/aws-cdk/pull/39410">#39410</a></span><span class="t">Explain how to pass null Helm chart values from non-TypeScript languages</span><span class="v">v2.275.0</span></li>
+      </ol>
+      <div class="pending rv">
+        <h3>Currently in review</h3>
+        <ul>
+          <li><a href="https://github.com/aws/aws-cdk/pull/39476">aws-cdk #39476</a>Amazon Linux 2023 for self-managed auto scaling group capacity</li>
+          <li><a href="https://github.com/aws/aws-cdk/pull/39697">aws-cdk #39697</a>Fargate profile deletion fails after its creation is cancelled</li>
+          <li><a href="https://github.com/aws/aws-cdk/pull/39972">aws-cdk #39972</a><code>clusterLogging: []</code> fails cluster creation and blocks version updates</li>
+          <li><a href="https://github.com/aws/aws-cdk/pull/39675">aws-cdk #39675</a>Windows node group roles missing the <code>eks:kube-proxy-windows</code> group</li>
+          <li><a href="https://github.com/eksctl-io/eksctl/pull/8907">eksctl #8907</a>Missing EFS CSI driver permissions in the well-known policy</li>
+          <li><a href="https://github.com/awslabs/cdk-eks-blueprints/pull/1264">cdk-eks-blueprints #1264</a>Sync EBS and EFS CSI driver IAM policies with upstream</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="guardian">
+    <div class="wrap">
+      <div class="head rv"><span class="num">03 — Project</span><h2>Visibility, <em>not control</em></h2></div>
+      <div class="feature rv">
+        <div>
+          <span class="num">docker-mcp-guardian · Python · MIT</span>
+          <h3><a href="https://github.com/SivaSaiKrishnaSuryadevara/docker-mcp-guardian">An MCP server that keeps AI agents in their lane.</a></h3>
+          <p class="muted">Nine fixed tools for logs, stats, health, events and Compose projects. Environment variable values are withheld. The one write action, a restart, is off by default and checked against deny and allow lists on Docker's resolved container name. It fails closed when no acceptable Docker endpoint exists, and release images are signed with Sigstore cosign and carry build provenance.</p>
+          <div class="tags">
+            <a class="tag" href="https://pypi.org/project/docker-mcp-guardian/">PyPI</a>
+            <a class="tag" href="https://registry.modelcontextprotocol.io/v0/servers?search=docker-mcp-guardian">Official MCP Registry</a>
+            <a class="tag" href="https://glama.ai/mcp/servers/SivaSaiKrishnaSuryadevara/docker-mcp-guardian">Glama · 20 Best Docker MCP Servers (Dec 2026)</a>
+          </div>
+        </div>
+        <svg class="flow" viewBox="0 0 420 360" role="img" aria-label="An AI agent calls Guardian, which applies a write gate, input validation and a name guard, and bounded scans, before reaching the Docker daemon">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="hd" d="M0 0 10 5 0 10z"/></marker></defs>
+          <rect class="b" x="110" y="4" width="200" height="58" rx="29"/>
+          <text class="t1" x="210" y="32" text-anchor="middle">AI agent</text>
+          <text class="t2" x="210" y="49" text-anchor="middle">claude · cursor · vs code</text>
+          <path class="ln" d="M210 66 V96" marker-end="url(#ah)"/>
+          <rect class="g" x="40" y="102" width="340" height="156" rx="20"/>
+          <text class="t1" x="210" y="134" text-anchor="middle">Guardian</text>
+          <rect class="gate" x="62" y="148" width="296" height="28" rx="14"/><text class="gn" x="78" y="166">01</text><text class="gt" x="104" y="166">Write gate — restarts off by default</text>
+          <rect class="gate" x="62" y="182" width="296" height="28" rx="14"/><text class="gn" x="78" y="200">02</text><text class="gt" x="104" y="200">Input validation &amp; name guard</text>
+          <rect class="gate" x="62" y="216" width="296" height="28" rx="14"/><text class="gn" x="78" y="234">03</text><text class="gt" x="104" y="234">Bounded scans — fail closed</text>
+          <path class="ln" d="M210 262 V292" marker-end="url(#ah)"/>
+          <rect class="b" x="110" y="298" width="200" height="58" rx="29"/>
+          <text class="t1" x="210" y="326" text-anchor="middle">Docker daemon</text>
+          <text class="t2" x="210" y="343" text-anchor="middle">rootless preferred</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="band">
+    <div class="wrap">
+      <div class="head rv"><span class="num">04 — Experience</span><h2>Where I've <em>worked</em></h2></div>
+      <ol class="xp">
+        <li class="rv"><span class="when">Mar 2026 — Present</span><div>
+          <h3>Senior DevOps Engineer</h3><div class="co">Evinova (AstraZeneca) <span>· Full-time · Gaithersburg, MD</span></div>
+          <p>Cloud platform infrastructure for life sciences and digital health platforms under GxP, HIPAA and GDPR compliance.</p></div></li>
+        <li class="rv"><span class="when">Jun 2022 — Mar 2026</span><div>
+          <h3>Sr. AWS DevOps &amp; AEM Cloud Engineer</h3><div class="co">T. Rowe Price <span>· Contract · Hybrid</span></div>
+          <p>Led the modernization of Adobe Experience Manager from 6.5 to AEM as a Cloud Service (AEMaaCS), driving scalability and automation across enterprise clusters.</p></div></li>
+        <li class="rv"><span class="when">Jul 2021 — May 2022</span><div>
+          <h3>Sr. AWS DevOps &amp; AEM Cloud Engineer</h3><div class="co">Verizon <span>· Contract · Remote</span></div>
+          <p>Managed enterprise AEM environments (author, publish, dispatcher, CDN) for performance, reliability and security; automated deployments with Cloud Manager pipelines, GitLab CI/CD and AWS infrastructure.</p></div></li>
+        <li class="rv"><span class="when">Jun 2019 — Jun 2021</span><div>
+          <h3>Sr. AEM DevOps Engineer</h3><div class="co">T. Rowe Price <span>· Contract · Owings Mills, MD</span></div>
+          <p>Led the AEM 6.4 → 6.5 upgrade with zero downtime and introduced CI/CD automation with GitLab and Cloud Manager, reducing deployment time from hours to minutes. Built centralized observability dashboards in Splunk.</p></div></li>
+        <li class="rv"><span class="when">May 2018 — May 2019</span><div>
+          <h3>AEM DevOps Engineer</h3><div class="co">Fiat Chrysler Automobiles <span>· Contract · Auburn Hills, MI</span></div>
+          <p>Migrated AEM platforms from 6.3 to 6.4 and refactored legacy components for Touch UI using HTL and Sling Models. Automated deployments, cache flushes and CDN routing with Akamai.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="writing">
+    <div class="wrap">
+      <div class="head rv"><span class="num">05 — Writing &amp; talks</span><h2>Things I've <em>written</em></h2></div>
+      <div class="grid rv">
+        <a class="cell" href="https://hackernoon.com/dont-hand-claude-your-docker-socket-build-it-a-guarded-one"><span class="src">HackerNoon · Oct 2026</span><span class="tt">Don't Hand Claude Your Docker Socket: Build It a Guarded One</span></a>
+        <a class="cell" href="https://hackernoon.com/hardening-production-multi-container-topologies-with-docker-compose-v2"><span class="src">HackerNoon · Nov 2026</span><span class="tt">Hardening Production Multi-Container Topologies with Docker Compose v2</span></a>
+        <a class="cell" href="https://hackernoon.com/taming-autonomous-ai-agents-with-rootless-docker"><span class="src">HackerNoon · Nov 2026</span><span class="tt">Taming Autonomous AI Agents with Rootless Docker</span></a>
+        <a class="cell" href="https://dzone.com/articles/automated-docker-build-fixes"><span class="src">DZone · Nov 2026</span><span class="tt">Building a Self-Healing Docker CI Gatekeeper With BuildKit</span></a>
+      </div>
+      <p class="aside rv"><em>Listed first</em> among HackerNoon's Software Engineering top writers on 28 November 2026 · <a href="https://medium.com/@sivasaikrishna.suryadevara">17 articles on Medium</a> on Adobe Experience Manager architecture, migration and headless delivery.</p>
+
+      <h3 class="h3 rv">Talks</h3>
+      <div class="grid rv">
+        <div class="cell"><span class="src">Keynote · Oct 2025</span><span class="tt">The Future of Intelligent Digital Experience Platforms</span><span class="vv">CIMA 2025, NIT Puducherry</span></div>
+        <div class="cell"><span class="src">Invited speaker · Oct 2025</span><span class="tt">ICAIN 2025</span><span class="vv">International Conference on Artificial Intelligence and Networking, BITS Pilani Dubai Campus</span></div>
+        <div class="cell"><span class="src">Speaker · Dec 2025</span><span class="tt">Building Scalable and Modern Digital Experiences Using Adobe Experience Manager</span><span class="vv">Global Artificial Intelligence Virtual Conference</span></div>
+        <div class="cell"><span class="src">Invited speaker · Nov 2023</span><span class="tt">ICCCNet 2023</span><span class="vv">International Conference on Computing and Communication Networks, Manchester Metropolitan University</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="band">
+    <div class="wrap">
+      <div class="head rv"><span class="num">06 — Research</span><h2>Papers &amp; <em>patents</em></h2></div>
+      <div class="grid rv">
+        <a class="cell" href="https://doi.org/10.1109/ICNPCV69434.2026.11708749"><span class="src">IEEE · ICNPCV 2026</span><span class="tt">Distributed Data Processing Frameworks for Real-Time Analytics Systems</span></a>
+        <a class="cell" href="https://doi.org/10.1109/ICNPCV69434.2026.11708990"><span class="src">IEEE · ICNPCV 2026</span><span class="tt">Language Model-Based Cyber Threat Intelligence Systems</span></a>
+        <a class="cell" href="https://doi.org/10.1109/I3CTCON68242.2026.11507837"><span class="src">IEEE · I3CTCON 2026</span><span class="tt">Cognitive AI Orchestration for Autonomous Edge-Cloud Continuums</span></a>
+        <a class="cell" href="https://doi.org/10.1109/ICSFT66733.2026.11506646"><span class="src">IEEE · ICSFT 2026</span><span class="tt">Multi-Cloud Program Management for Large Scale Deployment</span></a>
+        <a class="cell" href="https://doi.org/10.1109/ICEEI68459.2025.11330686"><span class="src">IEEE · ICEEI 2025</span><span class="tt">Deep Reinforcement Policy for Coordinating Cooperative Autonomous Vehicles at Highway Intersection Merges</span></a>
+        <div class="cell"><span class="src">Patent application · India</span><span class="tt">Predictive CI/CD Failure Prevention and Automated Remediation Using Large-Language Models</span><span class="vv">Application 202641038921 · sole inventor · filed 29 Mar 2026, published 10 Apr 2026, awaiting examination</span></div>
+      </div>
+      <p class="aside rv">Also: UK Registered Design 6528756, Desk-Mounted Computer Display Unit for Pipeline and Sales Data (co-proprietor with Satyendra Kumar Vanapalli, registered 24 May 2026).</p>
+    </div>
+  </section>
+
+  <section id="recognition">
+    <div class="wrap">
+      <div class="head rv"><span class="num">07 — Service</span><h2>Review &amp; <em>credentials</em></h2></div>
+      <div class="cols">
+        <ul class="plain rv">
+          <li><span class="k">Journal peer reviewer</span><span class="s">Elsevier (Engineering Applications of Artificial Intelligence; Data in Brief) and Springer Nature (Discover Artificial Intelligence)</span></li>
+          <li><span class="k">IEEE Senior Member review panel</span><span class="s">Panelist, IEEE Admission and Advancement Committee, Region 2 · November 2026</span></li>
+          <li><span class="k">Project evaluator</span><span class="s">Kennesaw State University C-Day Research Showcase · April 2025</span></li>
+        </ul>
+        <ul class="plain rv">
+          <li><span class="k">IEEE Senior Member</span><span class="s">SMIEEE</span></li>
+          <li><span class="k">Fellow, Soft Computing Research Society</span><span class="s">FSCRS</span></li>
+          <li><span class="k">Adobe Certified Expert</span><span class="s">AEM Sites Developer</span></li>
+          <li><span class="k">M.S. Computer Science</span><span class="s">Sacred Heart University, USA · 2013 – 2014</span></li>
+          <li><span class="k">Bachelor's, Electrical, Electronics and Communications Engineering</span><span class="s">JNTUH College of Engineering Hyderabad, India · 2005 – 2009</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact band">
+    <div class="wrap">
+      <span class="num rv">08 — Get in touch</span>
+      <h2 class="rv">Let's build something <em>reliable.</em></h2>
+      <p class="rv">Happy to talk about platform engineering, Kubernetes on AWS, IaC security or open-source collaboration.</p>
+      <div class="cta rv">
+        <a class="btn dark" href="https://www.linkedin.com/in/siva-sai-krishna-s-5a8677186/">Message on LinkedIn <span class="arr">→</span></a>
+        <a class="btn line" href="https://github.com/SivaSaiKrishnaSuryadevara">GitHub</a>
+      </div>
+      <div class="elsewhere rv">
+        <a href="https://orcid.org/0009-0009-0674-2658">ORCID</a>
+        <a href="https://ieeexplore.ieee.org/author/924441199934166">IEEE Xplore</a>
+        <a href="https://hackernoon.com/u/sivasaikrishna">HackerNoon</a>
+        <a href="https://dzone.com/users/5599475/siva-sai-krishna-suryadevara.html">DZone</a>
+        <a href="https://medium.com/@sivasaikrishna.suryadevara">Medium</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Siva Sai Krishna Suryadevara</span>
+    <span>Last updated December 2026</span>
+  </div>
+</footer>
+
 <script>
   (function () {
     var y = document.getElementById('y'); if (y) y.textContent = new Date().getFullYear();
@@ -498,54 +520,17 @@
       root.setAttribute('data-theme', next);
       try { localStorage.setItem('theme', next); } catch (e) {}
     });
+    var bar = document.getElementById('bar');
+    function onScroll() { bar.classList.toggle('solid', window.scrollY > 40); }
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    // cursor spotlight (pointer devices only)
-    if (!reduce && window.matchMedia('(pointer: fine)').matches) {
-      window.addEventListener('pointermove', function (e) {
-        root.style.setProperty('--mx', e.clientX + 'px');
-        root.style.setProperty('--my', e.clientY + 'px');
-      }, { passive: true });
-    }
-
-    // count-up stats
-    if (!reduce) {
-      document.querySelectorAll('.stat b[data-to]').forEach(function (el) {
-        var to = +el.dataset.to, suf = el.dataset.suffix || '', start = null;
-        el.textContent = '0' + suf;
-        function step(t) {
-          if (!start) start = t;
-          var p = Math.min((t - start) / 1100, 1), e = 1 - Math.pow(1 - p, 3);
-          el.textContent = Math.round(to * e) + suf;
-          if (p < 1) requestAnimationFrame(step);
-        }
-        setTimeout(function () { requestAnimationFrame(step); }, 300);
-      });
-    }
-
-    if (!('IntersectionObserver' in window)) {
-      document.querySelectorAll('.reveal').forEach(function (s) { s.classList.add('in'); });
-      return;
-    }
-    // reveal sections
-    var rv = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); rv.unobserve(e.target); } });
-    }, { rootMargin: '0px 0px -10% 0px' });
-    document.querySelectorAll('.reveal').forEach(function (s) { rv.observe(s); });
-
-    // active nav
-    var links = document.querySelectorAll('.nav a'), map = {};
-    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var els = document.querySelectorAll('.rv');
+    window.addEventListener('beforeprint', function () { els.forEach(function (e) { e.classList.add('in'); }); });
+    if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
     var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) {
-          links.forEach(function (a) { a.classList.remove('active'); });
-          var a = map[e.target.id]; if (a) a.classList.add('active');
-        }
-      });
-    }, { rootMargin: '-30% 0px -60% 0px' });
-    document.querySelectorAll('main section').forEach(function (s) { io.observe(s); });
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (e) { io.observe(e); });
   })();
 </script>
 </body>
