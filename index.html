@@ -170,6 +170,9 @@
     .ledger .r a { text-decoration: none; color: var(--accent); }
     .ledger .t { font-size: .98rem; }
     .ledger .v { font: 500 .76rem var(--mono); color: var(--sage); }
+    .ledger .v a, .ledger .t a, .numbers a { color: inherit; text-decoration: none; }
+    .ledger .v a:hover, .ledger .t a:hover, .numbers a:hover span { color: var(--accent); text-decoration: underline; }
+    a.cell .vv::after { content: " ↗"; color: var(--accent); }
     @media (min-width: 760px) { .ledger .v { text-align: right; } }
     .pending { margin-top: 48px; }
     .pending h3 { font: italic 400 1.7rem var(--serif); margin: 0 0 14px; }
@@ -325,17 +328,17 @@
         <dl class="facts rv">
           <div><dt>Name</dt><dd>Siva Sai Krishna Suryadevara</dd></div>
           <div><dt>Role</dt><dd>Senior DevOps Engineer</dd></div>
-          <div><dt>Currently</dt><dd>Evinova (AstraZeneca)</dd></div>
+          <div><dt>Currently</dt><dd><a href="https://www.evinova.com/">Evinova</a> (AstraZeneca)</dd></div>
           <div><dt>Based in</dt><dd>Maryland, USA</dd></div>
           <div><dt>Focus</dt><dd>AWS · EKS · IaC · container security</dd></div>
-          <div><dt>Member</dt><dd>IEEE Senior Member</dd></div>
+          <div><dt>Member</dt><dd><a href="#recognition">IEEE Senior Member</a></dd></div>
         </dl>
       </div>
       <div class="numbers rv">
         <div><b>16</b><span>years in software engineering</span></div>
         <div><b>8<sup>+</sup></b><span>years in DevOps</span></div>
-        <div><b>10</b><span>upstream fixes released</span></div>
-        <div><b>5</b><span>IEEE conference papers</span></div>
+        <div><a href="#open-source"><b>10</b><span>upstream fixes released</span></a></div>
+        <div><a href="https://ieeexplore.ieee.org/author/924441199934166"><b>5</b><span>IEEE conference papers</span></a></div>
       </div>
     </div>
   </section>
@@ -344,15 +347,15 @@
     <div class="wrap">
       <div class="head rv"><span class="num">02 — Open source</span><h2>Fixes that <em>shipped</em></h2></div>
       <ol class="ledger rv">
-        <li><span class="d">2026-12-01</span><span class="r">pod-identity <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/75">#75</a> <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/76">#76</a></span><span class="t">Included by the maintainer in #77: policies aligned with upstream projects</span><span class="v">v2.12.0</span></li>
-        <li><span class="d">2026-11-25</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/673">#673</a></span><span class="t">Add <code>ec2:ValidateSecurityGroupQuotasForInterface</code> to the load balancer controller policy</span><span class="v">v6.11.3</span></li>
-        <li><span class="d">2026-11-23</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/672">#672</a></span><span class="t">Align the EFS CSI <code>TagResource</code> condition with upstream (reported privately)</span><span class="v">v6.11.2</span></li>
-        <li><span class="d">2026-11-16</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/664">#664</a></span><span class="t">S3 Files permissions for the EFS CSI policy</span><span class="v">v6.11.0</span></li>
-        <li><span class="d">2026-11-16</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/665">#665</a></span><span class="t">Missing EBS CSI driver permissions</span><span class="v">v6.10.0</span></li>
-        <li><span class="d">2026-11-16</span><span class="r">pod-identity <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/71">#71</a></span><span class="t">S3 Files permissions for the <code>aws_efs_csi</code> policy</span><span class="v">v2.11.0</span></li>
-        <li><span class="d">2026-11-09</span><span class="r">aws-cdk <a href="https://github.com/aws/aws-cdk/pull/39428">#39428</a></span><span class="t">Self-managed nodes on newer Graviton instance types got an x86_64 AMI</span><span class="v">v2.276.0</span></li>
-        <li><span class="d">2026-11-02</span><span class="r">aws-cdk <a href="https://github.com/aws/aws-cdk/pull/39411">#39411</a></span><span class="t">Document the RBAC needed for ALB controller OIDC authentication</span><span class="v">v2.276.0</span></li>
-        <li><span class="d">2026-10-25</span><span class="r">aws-cdk <a href="https://github.com/aws/aws-cdk/pull/39410">#39410</a></span><span class="t">Explain how to pass null Helm chart values from non-TypeScript languages</span><span class="v">v2.275.0</span></li>
+        <li><span class="d">2026-12-01</span><span class="r">pod-identity <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/75">#75</a> <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/76">#76</a></span><span class="t">Included by the maintainer in <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/77">#77</a>: policies aligned with upstream projects</span><span class="v"><a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/releases/tag/v2.12.0">v2.12.0</a></span></li>
+        <li><span class="d">2026-11-25</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/673">#673</a></span><span class="t">Add <code>ec2:ValidateSecurityGroupQuotasForInterface</code> to the load balancer controller policy</span><span class="v"><a href="https://github.com/terraform-aws-modules/terraform-aws-iam/releases/tag/v6.11.3">v6.11.3</a></span></li>
+        <li><span class="d">2026-11-23</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/672">#672</a></span><span class="t">Align the EFS CSI <code>TagResource</code> condition with upstream (reported privately)</span><span class="v"><a href="https://github.com/terraform-aws-modules/terraform-aws-iam/releases/tag/v6.11.2">v6.11.2</a></span></li>
+        <li><span class="d">2026-11-16</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/664">#664</a></span><span class="t">S3 Files permissions for the EFS CSI policy</span><span class="v"><a href="https://github.com/terraform-aws-modules/terraform-aws-iam/releases/tag/v6.11.0">v6.11.0</a></span></li>
+        <li><span class="d">2026-11-16</span><span class="r">terraform-aws-iam <a href="https://github.com/terraform-aws-modules/terraform-aws-iam/pull/665">#665</a></span><span class="t">Missing EBS CSI driver permissions</span><span class="v"><a href="https://github.com/terraform-aws-modules/terraform-aws-iam/releases/tag/v6.10.0">v6.10.0</a></span></li>
+        <li><span class="d">2026-11-16</span><span class="r">pod-identity <a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/pull/71">#71</a></span><span class="t">S3 Files permissions for the <code>aws_efs_csi</code> policy</span><span class="v"><a href="https://github.com/terraform-aws-modules/terraform-aws-eks-pod-identity/releases/tag/v2.11.0">v2.11.0</a></span></li>
+        <li><span class="d">2026-11-09</span><span class="r">aws-cdk <a href="https://github.com/aws/aws-cdk/pull/39428">#39428</a></span><span class="t">Self-managed nodes on newer Graviton instance types got an x86_64 AMI</span><span class="v"><a href="https://github.com/aws/aws-cdk/releases/tag/v2.276.0">v2.276.0</a></span></li>
+        <li><span class="d">2026-11-02</span><span class="r">aws-cdk <a href="https://github.com/aws/aws-cdk/pull/39411">#39411</a></span><span class="t">Document the RBAC needed for ALB controller OIDC authentication</span><span class="v"><a href="https://github.com/aws/aws-cdk/releases/tag/v2.276.0">v2.276.0</a></span></li>
+        <li><span class="d">2026-10-25</span><span class="r">aws-cdk <a href="https://github.com/aws/aws-cdk/pull/39410">#39410</a></span><span class="t">Explain how to pass null Helm chart values from non-TypeScript languages</span><span class="v"><a href="https://github.com/aws/aws-cdk/releases/tag/v2.275.0">v2.275.0</a></span></li>
       </ol>
       <div class="pending rv">
         <h3>Currently in review</h3>
@@ -375,11 +378,13 @@
         <div>
           <span class="num">docker-mcp-guardian · Python · MIT</span>
           <h3><a href="https://github.com/SivaSaiKrishnaSuryadevara/docker-mcp-guardian">An MCP server that keeps AI agents in their lane.</a></h3>
-          <p class="muted">Nine fixed tools for logs, stats, health, events and Compose projects. Environment variable values are withheld. The one write action, a restart, is off by default and checked against deny and allow lists on Docker's resolved container name. It fails closed when no acceptable Docker endpoint exists, and release images are signed with Sigstore cosign and carry build provenance.</p>
+          <p class="muted">Nine fixed tools for logs, stats, health, events and Compose projects. Environment variable values are withheld. The one write action, a restart, is off by default and checked against deny and allow lists on Docker's resolved container name. It fails closed when no acceptable Docker endpoint exists, and release images are <a href="https://github.com/SivaSaiKrishnaSuryadevara/docker-mcp-guardian#verifying-release-images">signed with Sigstore cosign and carry build provenance</a>.</p>
           <div class="tags">
             <a class="tag" href="https://pypi.org/project/docker-mcp-guardian/">PyPI</a>
             <a class="tag" href="https://registry.modelcontextprotocol.io/v0/servers?search=docker-mcp-guardian">Official MCP Registry</a>
-            <a class="tag" href="https://glama.ai/mcp/servers/SivaSaiKrishnaSuryadevara/docker-mcp-guardian">Glama · 20 Best Docker MCP Servers (Dec 2026)</a>
+            <a class="tag" href="https://glama.ai/mcp/servers/SivaSaiKrishnaSuryadevara/docker-mcp-guardian">Glama</a>
+            <a class="tag" href="https://glama.ai/mcp/best/docker">#17 · 20 Best Docker MCP Servers (Dec 2026)</a>
+            <a class="tag" href="https://github.com/SivaSaiKrishnaSuryadevara/docker-mcp-guardian/releases">Releases</a>
           </div>
         </div>
         <svg class="flow" viewBox="0 0 420 360" role="img" aria-label="An AI agent calls Guardian, which applies a write gate, input validation and a name guard, and bounded scans, before reaching the Docker daemon">
@@ -407,7 +412,7 @@
       <div class="head rv"><span class="num">04 — Experience</span><h2>Where I've <em>worked</em></h2></div>
       <ol class="xp">
         <li class="rv"><span class="when">Mar 2026 — Present</span><div>
-          <h3>Senior DevOps Engineer</h3><div class="co">Evinova (AstraZeneca) <span>· Full-time · Gaithersburg, MD</span></div>
+          <h3>Senior DevOps Engineer</h3><div class="co"><a href="https://www.evinova.com/">Evinova</a> (AstraZeneca) <span>· Full-time · Gaithersburg, MD</span></div>
           <p>Cloud platform infrastructure for life sciences and digital health platforms under GxP, HIPAA and GDPR compliance.</p></div></li>
         <li class="rv"><span class="when">Jun 2022 — Mar 2026</span><div>
           <h3>Sr. AWS DevOps &amp; AEM Cloud Engineer</h3><div class="co">T. Rowe Price <span>· Contract · Hybrid</span></div>
@@ -438,10 +443,10 @@
 
       <h3 class="h3 rv">Talks</h3>
       <div class="grid rv">
-        <div class="cell"><span class="src">Keynote · Oct 2025</span><span class="tt">The Future of Intelligent Digital Experience Platforms</span><span class="vv">CIMA 2025, NIT Puducherry</span></div>
-        <div class="cell"><span class="src">Invited speaker · Oct 2025</span><span class="tt">ICAIN 2025</span><span class="vv">International Conference on Artificial Intelligence and Networking, BITS Pilani Dubai Campus</span></div>
-        <div class="cell"><span class="src">Speaker · Dec 2025</span><span class="tt">Building Scalable and Modern Digital Experiences Using Adobe Experience Manager</span><span class="vv">Global Artificial Intelligence Virtual Conference</span></div>
-        <div class="cell"><span class="src">Invited speaker · Nov 2023</span><span class="tt">ICCCNet 2023</span><span class="vv">International Conference on Computing and Communication Networks, Manchester Metropolitan University</span></div>
+        <a class="cell" href="https://www.scrs.in/conference/CIMA2025/speaker/talk/1602"><span class="src">Keynote · Oct 2025</span><span class="tt">The Future of Intelligent Digital Experience Platforms</span><span class="vv">CIMA 2025, NIT Puducherry</span></a>
+        <a class="cell" href="https://www.bits-pilani.ac.in/event/icain-conf-2025/"><span class="src">Invited speaker · Oct 2025</span><span class="tt">ICAIN 2025</span><span class="vv">International Conference on Artificial Intelligence and Networking, BITS Pilani Dubai Campus</span></a>
+        <a class="cell" href="https://www.globalbigdataconference.com/"><span class="src">Speaker · Dec 2025</span><span class="tt">Building Scalable and Modern Digital Experiences Using Adobe Experience Manager</span><span class="vv">Global Artificial Intelligence Virtual Conference</span></a>
+        <a class="cell" href="https://link.springer.com/conference/icccn"><span class="src">Invited speaker · Nov 2023</span><span class="tt">ICCCNet 2023</span><span class="vv">International Conference on Computing and Communication Networks, Manchester Metropolitan University</span></a>
       </div>
     </div>
   </section>
@@ -466,13 +471,13 @@
       <div class="head rv"><span class="num">07 — Service</span><h2>Review &amp; <em>credentials</em></h2></div>
       <div class="cols">
         <ul class="plain rv">
-          <li><span class="k">Journal peer reviewer</span><span class="s">Elsevier (Engineering Applications of Artificial Intelligence; Data in Brief) and Springer Nature (Discover Artificial Intelligence)</span></li>
+          <li><a class="k" href="https://orcid.org/0009-0009-0674-2658">Journal peer reviewer</a><span class="s">Elsevier (Engineering Applications of Artificial Intelligence; Data in Brief) and Springer Nature (Discover Artificial Intelligence; Soft Computing), verified on ORCID</span></li>
           <li><span class="k">IEEE Senior Member review panel</span><span class="s">Panelist, IEEE Admission and Advancement Committee, Region 2 · November 2026</span></li>
-          <li><span class="k">Project evaluator</span><span class="s">Kennesaw State University C-Day Research Showcase · April 2025</span></li>
+          <li><a class="k" href="https://www.kennesaw.edu/ccse/events/computing-showcase/sp25-cday-program.php">Project evaluator</a><span class="s">Kennesaw State University C-Day Research Showcase · April 2025</span></li>
         </ul>
         <ul class="plain rv">
           <li><span class="k">IEEE Senior Member</span><span class="s">SMIEEE</span></li>
-          <li><span class="k">Fellow, Soft Computing Research Society</span><span class="s">FSCRS</span></li>
+          <li><a class="k" href="https://www.scrs.in/scrs-fellow/694">Fellow, Soft Computing Research Society</a><span class="s">FSCRS</span></li>
           <li><span class="k">Adobe Certified Expert</span><span class="s">AEM Sites Developer</span></li>
           <li><span class="k">M.S. Computer Science</span><span class="s">Sacred Heart University, USA · 2013 – 2014</span></li>
           <li><span class="k">Bachelor's, Electrical, Electronics and Communications Engineering</span><span class="s">JNTUH College of Engineering Hyderabad, India · 2005 – 2009</span></li>
